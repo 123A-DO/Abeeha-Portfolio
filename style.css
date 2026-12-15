@@ -1,0 +1,519 @@
+/* =========================================
+   CSS VARIABLES
+   ========================================= */
+
+:root {
+    --primary-color: #6c3fc5;
+    --secondary-color: #8a5fe0;
+    --light-blue: #dff3ff;
+    --light-background: #f5f3fa;
+    --dark-color: #1a1a1a;
+    --white: #ffffff;
+    --text-color: #444444;
+}
+
+
+/* =========================================
+   UNIVERSAL SELECTOR
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY
+   ========================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    background-color: var(--white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: var(--primary-color);
+}
+
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 500;
+}
+
+
+/* PSEUDO CLASSES */
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+nav a:active {
+    color: red;
+}
+
+nav a:focus {
+    outline: 2px solid var(--primary-color);
+}
+
+nav a:visited {
+    color: #7048a8;
+}
+
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.hero {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    padding: 50px 5%;
+    background-color: var(--light-background);
+}
+
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+    /* Text shadow */
+    text-shadow: 2px 2px 4px #cccccc;
+}
+
+
+.hero p {
+    color: var(--text-color);
+    margin-bottom: 25px;
+}
+
+.profile-image {
+    width: 230px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 80px;
+    border: 4px solid var(--white);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    right: 10%;
+    bottom: 240px;
+}
+/* =========================================
+   BUTTON
+   ========================================= */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+
+/* Pseudo-class */
+
+.btn:hover {
+    background-color: var(--secondary-color);
+
+    transform: scale(1.05);
+}
+
+.btn:active {
+    background-color: #4b238e;
+}
+
+
+/* =========================================
+   SECTIONS
+   ========================================= */
+
+section {
+    padding: 60px 5%;
+}
+
+
+section h2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 24px;
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   ABOUT
+   ========================================= */
+
+#about {
+    background-color: var(--white);
+}
+
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+.about-text {
+    background-color: var(--light-background);
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid var(--primary-color);
+}
+
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+
+.about-text ul {
+    padding-left: 25px;
+}
+
+
+/* =========================================
+   EDUCATION TABLE
+   ========================================= */
+
+#education {
+    background-color: #ffffff;
+}
+
+
+.education-table {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    border: 2px solid var(--primary-color);
+}
+
+
+.education-table th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 14px;
+    border: 1px solid white;
+}
+
+
+.education-table td {
+    padding: 14px;
+    border: 1px solid #bbbbbb;
+    text-align: center;
+}
+
+
+/* Light blue for LEFT SIDE CELLS */
+
+.education-table .left-cell {
+    background-color: var(--light-blue);
+    font-weight: bold;
+    color: #164a66;
+}
+
+
+/* =========================================
+   PROJECTS
+   ========================================= */
+
+#projects {
+    background-color: var(--light-background);
+}
+
+
+.project-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.project-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+
+.project-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+
+.project-card p {
+    color: var(--text-color);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 15px;
+    background-color: var(--light-blue);
+    color: var(--primary-color);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   STUDENT SKILL CARD
+   ========================================= */
+
+.skill-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+    background-color: var(--light-background);
+    border: 2px solid var(--primary-color);
+    border-radius: 20px;
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+
+/* ID SELECTOR */
+
+#skill-title {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-family: "Times New Roman", Times, serif;
+}
+
+
+/* Hover Effect */
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    background-color: #eeeeff;
+    box-shadow:
+        0 10px 25px rgba(108, 63, 197, 0.25);
+}
+
+
+.skill-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: var(--white);
+    border-radius: 10px;
+    border-left: 5px solid var(--primary-color);
+    transition: 0.3s;
+}
+
+
+.skill-item:hover {
+    background-color: var(--light-blue);
+    transform: translateX(5px);
+}
+
+
+.skill-item h4 {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+
+.skill-item p {
+    color: var(--text-color);
+}
+
+
+/* =========================================
+   CONTACT
+   ========================================= */
+
+#contact {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+
+#contact h2 {
+    color: white;
+}
+
+
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+.contact-info p {
+    margin-bottom: 20px;
+}
+
+
+.contact-form p {
+    margin-bottom: 15px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    outline: none;
+}
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border: 2px solid black;
+}
+
+
+/* Attribute Value Selectors */
+
+input[type="text"] {
+    background-color: #ffffff;
+}
+
+
+input[type="email"] {
+    background-color: #ffffff;
+}
+
+
+button[type="submit"] {
+    width: 150px;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    color: var(--primary-color);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button[type="submit"]:hover {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--dark-color);
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        background-size: 150px;
+        padding-top: 180px;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .education-table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+}
